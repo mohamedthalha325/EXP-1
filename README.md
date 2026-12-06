@@ -51,6 +51,7 @@ b. To verify Kirchhoff's Current Law (KCL) for the given circuit.
 12. Repeat the measurements for different input-voltage values and tabulate the readings.
 
 ## CIRCUIT DIAGRAMS
+<img width="462" height="461" alt="image" src="https://github.com/user-attachments/assets/e5fa2fbb-c98c-432c-9acd-274c0b545296" />
 
 ### A. KVL circuit diagram
 
